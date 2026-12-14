@@ -1,0 +1,25 @@
+{
+ "name": "Doxa Court",
+ "short_name": "Doxa Court",
+ "description": "Order food, book rooms, tables and the conference hall at Doxa Court, Bolgatanga.",
+ "start_url": ".",
+ "scope": ".",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#34084f",
+ "theme_color": "#34084f",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
